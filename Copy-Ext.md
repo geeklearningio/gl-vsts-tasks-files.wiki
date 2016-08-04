@@ -1,1 +1,0 @@
-This task is very similar to native copy task. It uses micromatch to perform exclusions in a gulp like style.

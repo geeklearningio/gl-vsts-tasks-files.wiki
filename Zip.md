@@ -1,1 +1,0 @@
-This task zips files and is support both on Windows and xplat agent.
